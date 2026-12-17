@@ -1,6 +1,6 @@
 cask "vixen" do
-  version "0.0.2"
-  sha256 "c3d34079f376dcd1f3bdbc6d2c46d217ad4cf43a94afa9e93e6d4ed2c75b1a50"
+  version "0.0.3"
+  sha256 "c26f41daf1ff159935af8e3b3db50729e8db666b5d80120e78abe85fce4526af"
 
   url "https://github.com/DominiqueSmaele/vixen/releases/download/v#{version}/Vixen_#{version}_aarch64.dmg"
   name "Vixen"
@@ -12,6 +12,7 @@ cask "vixen" do
     strategy :github_latest
   end
 
+  auto_updates true
   depends_on arch: :arm64
   depends_on :macos
 
