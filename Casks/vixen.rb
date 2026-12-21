@@ -1,6 +1,6 @@
 cask "vixen" do
-  version "0.0.9"
-  sha256 "60db7e4623ebc2138c5031a4feb447201fdab6eba441257270ac31cf304f69ed"
+  version "0.0.10"
+  sha256 "74e7039d758533f5cd0fc2eb5745f2e57834a5c1c69114d5adec24e255812318"
 
   url "https://github.com/DominiqueSmaele/vixen/releases/download/v#{version}/Vixen_#{version}_aarch64.dmg"
   name "Vixen"
